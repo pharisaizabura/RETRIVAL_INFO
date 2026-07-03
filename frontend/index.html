@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Front-End Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #f6f8fb;
+      color: #222;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+      padding: 20px;
+      max-width: 640px;
+    }
+    button {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sample Front-End HTML</h1>
+    <p>This is a simple static page you can use as a starting point.</p>
+  </header>
+
+  <section class="card">
+    <h2>Welcome</h2>
+    <p>Use this page to build a front-end prototype or test a browser-based UI.</p>
+    <button id="actionButton">Click me</button>
+    <p id="message" style="margin-top: 16px; color: #334155;"></p>
+  </section>
+
+  <script>
+    const button = document.getElementById('actionButton');
+    const message = document.getElementById('message');
+
+    button.addEventListener('click', () => {
+      message.textContent = 'Button clicked! You can replace this with your own front-end logic.';
+    });
+  </script>
+</body>
+</html>
